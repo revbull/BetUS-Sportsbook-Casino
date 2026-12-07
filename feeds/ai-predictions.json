@@ -3,9 +3,9 @@
     "sport": "NFL",
     "matchup": "49ers vs Eagles",
     "market": "Point Spread",
-    "confidence": "High",
+    "confidence": "Low",
     "url": "/ai-sports-predictions/nfl/",
-    "updated": "2026-12-06T14:56:46.782460Z"
+    "updated": "2026-12-07T17:59:10.374682Z"
   },
   {
     "sport": "NBA",
@@ -13,14 +13,14 @@
     "market": "Over / Under",
     "confidence": "Low",
     "url": "/ai-sports-predictions/nba/",
-    "updated": "2026-12-06T14:56:46.782487Z"
+    "updated": "2026-12-07T17:59:10.374707Z"
   },
   {
     "sport": "NBA",
-    "matchup": "Warriors vs Suns",
-    "market": "Over / Under",
+    "matchup": "Bucks vs Heat",
+    "market": "Moneyline",
     "confidence": "Low",
     "url": "/ai-sports-predictions/nba/",
-    "updated": "2026-12-06T14:56:46.782491Z"
+    "updated": "2026-12-07T17:59:10.374713Z"
   }
 ]
