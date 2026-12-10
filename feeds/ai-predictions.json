@@ -3,17 +3,17 @@
     "sport": "NBA",
     "matchup": "Lakers vs Celtics",
     "market": "Over / Under",
-    "confidence": "High",
+    "confidence": "Low",
     "url": "/ai-sports-predictions/nba/",
-    "updated": "2026-12-09T19:45:48.677960Z"
+    "updated": "2026-12-10T21:41:25.225532Z"
   },
   {
     "sport": "NBA",
     "matchup": "Warriors vs Suns",
     "market": "Over / Under",
-    "confidence": "High",
+    "confidence": "Low",
     "url": "/ai-sports-predictions/nba/",
-    "updated": "2026-12-09T19:45:48.677991Z"
+    "updated": "2026-12-10T21:41:25.225559Z"
   },
   {
     "sport": "NBA",
@@ -21,6 +21,6 @@
     "market": "Moneyline",
     "confidence": "Medium",
     "url": "/ai-sports-predictions/nba/",
-    "updated": "2026-12-09T19:45:48.677999Z"
+    "updated": "2026-12-10T21:41:25.225564Z"
   }
 ]
