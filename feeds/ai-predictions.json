@@ -1,11 +1,11 @@
 [
   {
-    "sport": "NFL",
-    "matchup": "Chiefs vs Bills",
-    "market": "Moneyline",
-    "confidence": "Medium",
-    "url": "/ai-sports-predictions/nfl/",
-    "updated": "2026-12-24T12:59:48.896109Z"
+    "sport": "NBA",
+    "matchup": "Warriors vs Suns",
+    "market": "Over / Under",
+    "confidence": "High",
+    "url": "/ai-sports-predictions/nba/",
+    "updated": "2026-12-25T12:52:43.915440Z"
   },
   {
     "sport": "NBA",
@@ -13,7 +13,7 @@
     "market": "Over / Under",
     "confidence": "Medium",
     "url": "/ai-sports-predictions/nba/",
-    "updated": "2026-12-24T12:59:48.896129Z"
+    "updated": "2026-12-25T12:52:43.915465Z"
   },
   {
     "sport": "NBA",
@@ -21,6 +21,6 @@
     "market": "Moneyline",
     "confidence": "Medium",
     "url": "/ai-sports-predictions/nba/",
-    "updated": "2026-12-24T12:59:48.896133Z"
+    "updated": "2026-12-25T12:52:43.915470Z"
   }
 ]
